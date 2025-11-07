@@ -1,0 +1,7 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Create post,50,433,275,1250,223.57,0.00%,0.00806,0.01,0,1387.6
+Update post,50,373,278,913,120.78,0.00%,0.00806,0.01,0,1418.6
+Delete post,50,342,273,468,68.35,0.00%,0.00806,0.01,0,1194.5
+Listing all posts,50,278,69,2709,489.6,0.00%,0.00806,0.23,0,28740.7
+Filter Specific posts,50,153,63,1187,169.87,0.00%,0.00806,0.03,0,4000
+TOTAL,250,316,63,2709,276.9,0.00%,0.04028,0.29,0.01,7348.3
